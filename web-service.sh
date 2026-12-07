@@ -11,7 +11,7 @@ case "$1" in
         echo "✅ Service installed and enabled"
         echo ""
         echo "Next steps:"
-        echo "  ./ui-service.sh start   # Start the service"
+        echo "  ./web-service.sh start   # Start the service"
         ;;
     start)
         echo "🚀 Starting service..."
@@ -36,7 +36,7 @@ case "$1" in
         ;;
     deploy)
         echo "🚀 Deploying and restarting service..."
-        ./ui-deploy.sh
+        ./web-deploy.sh
         echo ""
         echo "📦 Installing dependencies..."
         cd ~/law-crawler/ui
